@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".FragmentScrolle">
+
+    <ScrollView
+        android:id="@+id/Scroll"
+        android:layout_width="397dp"
+        android:layout_height="719dp"
+        android:layout_marginTop="5dp"
+        android:layout_marginEnd="5dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/text1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="مؤسسة الرعاية في الحيوان"
+                android:textColor="#000000"
+                android:textSize="24sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/textView2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="رعاية الحيوان الأليف هو مسؤولية أخلاقية وصحية تتطلب فهمًا عميقًا لاحتياجات الحيوان. سواء كنت تمتلك كلبًا، قطة، طائرًا، أو حيوانًا آخر، فإن الرعاية الجيدة تضمن طول العمر والسعادة. في هذا المقال، سنغطي الجوانب الأساسية للرعاية، مدعومة بمعلومات علمية ونصائح عملية"
+                android:textColor="#322F2F"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/textView3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="أهمية الرعاية الصحية"
+                android:textColor="#000000"
+                android:textSize="24sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/textView4"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="لصحة هي الأساس في رعاية الحيوان. يجب زيارة الطبيب البيطري بانتظام للكشف المبكر عن الأمراض. على سبيل المثال، يُنصح بتلقيح الكلاب والقطط ضد الأمراض الشائعة مثل الدوسنتاريا والسعار، كما أكدت منظمة الصحة العالمية للحيوان (OIE). كما يجب مراقبة علامات المرض مثل فقدان الشهية أو الخمول، وعلاج الطفيليات مثل البراغيث والقراد باستخدام منتجات آمنة مثل تلك المعتمدة من FDA"
+                android:textColor="#322F2F"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/textView5"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="التغذية السليمة"
+                android:textColor="#000000"
+                android:textSize="24sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/textView6"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="التغذية المتوازنة ضرورية لنمو الحيوان وصحته. يجب اختيار طعام يتناسب مع عمر الحيوان ونوعه. على سبيل المثال، تحتاج الكلاب إلى بروتين عالي (حوالي 18-25%)، بينما تحتاج القطط إلى تاورين لصحة القلب، كما أظهرت دراسات من الجمعية الأمريكية للطب البيطري (AVMA). تجنب الأطعمة السامة مثل الشوكولاتة أو البصل، واستشر الطبيب البيطري لتحديد الكميات اليومية لتجنب السمنة، التي تؤدي إلى مشاكل مثل السكري."
+                android:textColor="#322F2F"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/textView7"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="التمارين والنشاط البدني"
+                android:textColor="#000000"
+                android:textSize="24sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/textView8"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text=" التمارين تساعد في الحفاظ على الوزن الصحي وتقليل التوتر. للكلاب، يُوصى بـ30 دقيقة من المشي يوميًا، بينما تحتاج القطط إلى ألعاب تفاعلية لتشجيع الصيد الطبيعي. دراسات من جامعة كورنيل تظهر أن التمارين تقلل من سلوكيات المشاكل مثل العض أو الخدش. تأكد من توفير مساحة آمنة للعب، خاصة في المناطق الحضرية."
+                android:textColor="#322F2F"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/textView9"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="البيئة والراحة"
+                android:textColor="#000000"
+                android:textSize="24sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/textView10"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="يحتاج الحيوان إلى بيئة نظيفة ومريحة. نظف الأقفاص أو الأسرة يوميًا لمنع الروائح والأمراض. درجة الحرارة المثالية للكلاب هي 20-25 درجة مئوية، بينما تحتاج القطط إلى أماكن دافئة للنوم. استخدم مواد صديقة للبيئة للألعاب والأسرة لتجنب المواد الكيميائية الضارة، كما يوصي الاتحاد الأوروبي للحيوانات الأليفة."
+                android:textColor="#322F2F"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/textView11"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="الجوانب الأخلاقية والقانونية"
+                android:textColor="#000000"
+                android:textSize="24sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/textView12"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="رعاية الحيوان ليست مجرد واجب، بل حق أخلاقي. في دول مثل السعودية والإمارات، هناك قوانين تحمي الحيوانات من الإهمال، مثل قانون حماية الحيوانات في الإمارات. شجع على تبني الحيوانات بدلاً من شرائها، وتجنب التخلي عنها، حيث يؤدي ذلك إلى مشاكل اجتماعية كبيرة."
+                android:textColor="#322F2F"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/textView13"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="&quot;" />
+
+            <TextView
+                android:id="@+id/textView14"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="رعاية الحيوان تتطلب التزامًا يوميًا، لكنها تؤدي إلى علاقة أقوى وصحة أفضل. ابدأ بزيارة بيطري موثوق واستشر مصادر موثوقة مثل AVMA أو OIE للحصول على نصائح محدثة. إذا كنت بحاجة إلى مساعدة إضافية، تواصل مع جمعيات حماية الحيوان المحلية. تذكر، حيوانك يعتمد عليك!"
+                android:textColor="#322F2F"
+                android:textSize="16sp" />
+        </LinearLayout>
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>
